@@ -1,7 +1,6 @@
 import 'dotenv/config';
 import express from 'express';
 import path from 'path';
-import { createServer as createViteServer } from 'vite';
 import {
   checkRateLimit,
   clearFailedAttempts,
@@ -955,6 +954,7 @@ async function createApp() {
 
   // Vite development middleware is local-only. Vercel serves the built frontend as static output.
   if (process.env.VERCEL !== '1' && process.env.NODE_ENV !== 'production') {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
