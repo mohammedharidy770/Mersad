@@ -1,0 +1,231 @@
+{
+  "leads": [
+    {
+      "id": "lead_dental_demo",
+      "name": "عيادة أسنان افتراضية",
+      "category": "عيادات ومراكز طبية",
+      "city": "القاهرة",
+      "country": "مصر",
+      "website": "",
+      "socialUrl": "https://facebook.com/example-dental-clinic",
+      "phone": "+20 100 000 0000",
+      "email": "",
+      "source": "sample_demo",
+      "isExample": true,
+      "stage": "outreach_ready",
+      "score": 87,
+      "opportunityLevel": "high",
+      "campaignId": "cmp_dental_demo",
+      "notes": "مثال توضيحي مطابق لدراسة الحالة في مواصفات النظام — وليس بيانات عميل حقيقي.",
+      "research": {
+        "summary": "لا يوجد موقع إلكتروني معروف للعيادة. النشاط يعتمد حاليًا على صفحات التواصل الاجتماعي فقط مما يضيّع فرص الحجز المباشر والظهور في محركات البحث.",
+        "digitalGaps": [
+          "لا يوجد موقع إلكتروني معروف.",
+          "النشاط يعتمد على صفحات التواصل الاجتماعي فقط.",
+          "لا يوجد نظام حجز مواعيد إلكتروني أو جدول أطباء منظم.",
+          "توجد فرصة واضحة لتحسين الحضور الرقمي وبناء ثقة المرضى."
+        ],
+        "recommendations": [
+          "إنشاء موقع احترافي للعيادة يتضمن الخدمات والحجز الإلكتروني ومعلومات التواصل.",
+          "إضافة صفحة قبل وبعد النتائج وشهادات المرضى.",
+          "ربط الحجز مباشرة بالواتساب وتنبيهات المواعيد."
+        ],
+        "proposedOffer": "موقع عيادة متكامل + نظام حجز إلكتروني + تهيئة SEO محلي",
+        "estimatedValueUsd": 950,
+        "analyzedAt": "2026-12-07T02:16:27.676Z"
+      },
+      "createdAt": "2026-12-06T03:16:27.676Z",
+      "updatedAt": "2026-12-07T02:16:27.676Z"
+    },
+    {
+      "id": "lead_rest_demo_1",
+      "name": "مطعم ومشويات النخيل (مثال توضيحي)",
+      "category": "مطاعم",
+      "city": "الرياض",
+      "country": "السعودية",
+      "website": "",
+      "socialUrl": "https://instagram.com/example-nakheel-grill",
+      "phone": "+966 50 000 0001",
+      "email": "info@example-nakheel.test",
+      "source": "sample_demo",
+      "isExample": true,
+      "stage": "qualified",
+      "score": 91,
+      "opportunityLevel": "high",
+      "campaignId": "cmp_rest_demo",
+      "notes": "مثال توضيحي: رد العميل مهتم بالمنيو الرقمي والطلبات المباشرة لتقليل عمولات التطبيقات.",
+      "research": {
+        "summary": "المطعم نشط على إنستجرام لكنه يفتقد موقعًا خاصًا بالمنيو الرقمي والطلبات المباشرة بدون عمولة.",
+        "digitalGaps": [
+          "غياب موقع إلكتروني ومنيو تفاعلي سريع.",
+          "اعتماد كامل على تطبيقات التوصيل ذات العمولات المرتفعة.",
+          "صعوبة العثور على الفروع وأوقات العمل عبر جوجل."
+        ],
+        "recommendations": [
+          "بناء موقع سريع مع منيو QR وطلب مباشر عبر الواتساب.",
+          "إضافة خريطة الفروع وتقييمات الزوار."
+        ],
+        "proposedOffer": "موقع مطعم مع منيو رقمي تفاعلي وطلب مباشر",
+        "estimatedValueUsd": 1200,
+        "analyzedAt": "2026-12-07T02:16:27.676Z"
+      },
+      "createdAt": "2026-12-06T03:16:27.676Z",
+      "updatedAt": "2026-12-07T03:16:27.676Z"
+    },
+    {
+      "id": "lead_rest_demo_2",
+      "name": "مخبوزات وقهوة الصباح (مثال توضيحي)",
+      "category": "كافيهات ومخابز",
+      "city": "جدة",
+      "country": "السعودية",
+      "website": "https://example.org",
+      "socialUrl": "",
+      "phone": "+966 55 000 0002",
+      "email": "hello@example.org",
+      "source": "sample_demo",
+      "isExample": true,
+      "stage": "won",
+      "score": 84,
+      "opportunityLevel": "high",
+      "campaignId": "cmp_rest_demo",
+      "notes": "مثال توضيحي لعميل تم تحويله من قمع المتابعة إلى صفقة فعلية.",
+      "createdAt": "2026-12-06T03:16:27.676Z",
+      "updatedAt": "2026-12-07T03:16:27.676Z"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "cmp_dental_demo",
+      "name": "حملة عيادات الأسنان — مثال توضيحي",
+      "industry": "عيادات أسنان",
+      "location": "القاهرة",
+      "targetCount": 50,
+      "status": "active",
+      "discoveredCount": 2,
+      "qualifiedCount": 1,
+      "wonCount": 0,
+      "lastRunAt": "2026-12-07T02:16:27.676Z",
+      "createdAt": "2026-12-06T03:16:27.676Z"
+    },
+    {
+      "id": "cmp_rest_demo",
+      "name": "حملة المطاعم والكافيهات — مثال توضيحي",
+      "industry": "مطاعم وكافيهات",
+      "location": "الرياض",
+      "targetCount": 100,
+      "status": "active",
+      "discoveredCount": 3,
+      "qualifiedCount": 1,
+      "wonCount": 1,
+      "lastRunAt": "2026-12-07T02:16:27.676Z",
+      "createdAt": "2026-12-06T03:16:27.676Z"
+    }
+  ],
+  "outreach": [
+    {
+      "id": "out_dental_demo",
+      "leadId": "lead_dental_demo",
+      "leadName": "عيادة أسنان افتراضية",
+      "channel": "whatsapp",
+      "tone": "professional",
+      "body": "السلام عليكم فريق عيادة أسنان افتراضية،\nلاحظنا تميز حضوركم على منصات التواصل الاجتماعي، لكن عدم وجود موقع إلكتروني رسمي ونظام حجز أونلاين قد يفوّت على العيادة مرضى يبحثون عبر جوجل يوميًا.\nنقدر نجهز لكم نموذجًا أوليًا مجانيًا لموقع عيادة متكامل يشمل الخدمات، الحجز الإلكتروني، وربط الواتساب خلال أيام.\nهل يناسبكم نرسل لكم التصور المبدئي؟",
+      "status": "pending_approval",
+      "createdAt": "2026-12-07T02:16:27.676Z"
+    }
+  ],
+  "followUps": [
+    {
+      "id": "fu_rest_demo_1",
+      "leadId": "lead_rest_demo_1",
+      "leadName": "مطعم ومشويات النخيل (مثال توضيحي)",
+      "dueAt": "2026-12-08T03:16:27.676Z",
+      "status": "replied",
+      "channel": "whatsapp",
+      "clientReply": "أهلاً بك، فعلاً بندور على حل للمنيو والطلب المباشر. ممكن نعرف التكلفة والمدة المتوقعة؟",
+      "aiClassification": "asking_price",
+      "aiSummary": "العميل مهتم ويسأل مباشرة عن التكلفة والمدة — فرصة تأهيل عالية.",
+      "suggestedNextReply": "أهلاً بحضرتك! يسعدنا جدًا التعاون معاكم. باقة موقع المطعم مع المنيو الرقمي ونظام الطلب المباشر بتتراوح بين 750 إلى 1200 دولار حسب الفروع، والتنفيذ بيتم خلال 7 إلى 10 أيام عمل فقط. تحب نعمل مكالمة سريعة 10 دقائق بكرة نعرض فيها نموذج مشابه لمطاعم في الرياض؟",
+      "createdAt": "2026-12-06T03:16:27.676Z",
+      "updatedAt": "2026-12-07T02:16:27.676Z"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "ms_discovery",
+      "phase": "المرحلة 1",
+      "title": "محرك الاكتشاف عبر بحث جوجل (Gemini Search Grounding)",
+      "description": "اكتشاف الأنشطة التجارية الحقيقية وجمع بياناتها ومصادرها.",
+      "status": "completed",
+      "progress": 100
+    },
+    {
+      "id": "ms_auditor",
+      "phase": "المرحلة 2",
+      "title": "فاحص المواقع و PageSpeed Insights",
+      "description": "فحص سرعة الموقع، SSL، تجربة الموبايل، والـ SEO مع تحليل الذكاء الاصطناعي.",
+      "status": "completed",
+      "progress": 100
+    },
+    {
+      "id": "ms_funnel",
+      "phase": "المرحلة 3",
+      "title": "قمع التأهيل والمراجعة البشرية (Outreach & Approval)",
+      "description": "توليد رسائل مخصصة ومراجعتها قبل الإرسال ثم تصنيف الردود بالذكاء الاصطناعي.",
+      "status": "completed",
+      "progress": 100
+    },
+    {
+      "id": "ms_webhooks",
+      "phase": "المرحلة 4",
+      "title": "الربط التلقائي مع WhatsApp Business API / Email Webhook",
+      "description": "إمكانية ربط Webhook خارجي في الإعدادات لأتمتة الإرسال الرسمي.",
+      "status": "in_progress",
+      "progress": 75
+    }
+  ],
+  "tests": [
+    {
+      "id": "tst_health",
+      "name": "فحص استجابة الخادم وقاعدة البيانات",
+      "endpoint": "/api/health",
+      "status": "untested"
+    },
+    {
+      "id": "tst_gemini",
+      "name": "فحص اتصال Gemini API على السيرفر",
+      "endpoint": "GEMINI_API_KEY",
+      "status": "untested"
+    },
+    {
+      "id": "tst_ssrf",
+      "name": "فحص حارس الروابط ومنع الروابط الداخلية",
+      "endpoint": "/api/audit",
+      "status": "untested"
+    },
+    {
+      "id": "tst_store",
+      "name": "فحص القراءة والكتابة المستمرة للملفات",
+      "endpoint": "data/mersad-db.json",
+      "status": "untested"
+    }
+  ],
+  "settings": {
+    "agencyName": "مرصاد للحلول الرقمية",
+    "senderName": "فريق مرصاد",
+    "senderRole": "مطور ومستشار مواقع إلكترونية",
+    "portfolioUrl": "https://example.com/portfolio",
+    "defaultTone": "professional",
+    "autoDraftOutreach": true,
+    "autoQualifyReplies": true,
+    "theme": "dark",
+    "webhookOutreachUrl": ""
+  },
+  "chatHistory": [
+    {
+      "id": "chat_welcome",
+      "role": "assistant",
+      "content": "مرحبًا بك في MERSAD AI. أنا متصل مباشرة بقاعدة بيانات النظام الحالية (العملاء، الحملات، فحوصات المواقع، الموافقات، والمتابعات). اسألني مثلًا: \"ما هي أفضل الفرص المتاحة الآن؟\" أو \"اقترح لي الخطوة التالية\".",
+      "timestamp": "2026-12-07T03:16:27.676Z"
+    }
+  ]
+}

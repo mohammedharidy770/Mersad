@@ -1,0 +1,6 @@
+{
+  "name": "MERSAD — مِرْصَاد",
+  "description": "منصة ذكية لاكتشاف العملاء المحتملين وتحليل مواقعهم وتحويلهم إلى فرص عمل حقيقية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
