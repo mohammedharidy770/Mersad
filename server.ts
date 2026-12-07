@@ -31,7 +31,9 @@ import {
   readState,
   recomputeCampaignStats,
   writeState,
+  replaceCachedState,
 } from './server/store.ts';
+import { loadRemoteState, saveRemoteState } from './server/remote-store.ts';
 import type {
   Campaign,
   FollowUpItem,
@@ -56,9 +58,34 @@ function formatError(err: unknown): { status: number; error: string } {
   return { status: 500, error: msg };
 }
 
-async function startServer() {
+async function createApp() {
   const app = express();
   app.use(express.json({ limit: '1mb' }));
+
+  if (process.env.VERCEL === '1') {
+    app.use(async (_req, res, next) => {
+      try {
+        const remoteState = await loadRemoteState();
+        if (remoteState && typeof remoteState === 'object' && !Array.isArray(remoteState)) {
+          replaceCachedState(remoteState as ReturnType<typeof readState>);
+        }
+        const originalJson = res.json.bind(res);
+        (res as any).json = (body: unknown) => {
+          const currentState = readState();
+          return saveRemoteState(currentState)
+            .then(() => originalJson(body))
+            .catch((error) => {
+              console.error('MERSAD persistence error:', error);
+              return originalJson({ error: 'تعذر حفظ البيانات في قاعدة البيانات. حاول مرة أخرى.' });
+            });
+        };
+        next();
+      } catch (error) {
+        console.error('MERSAD database unavailable:', error);
+        res.status(503).json({ error: 'قاعدة بيانات مرصاد غير متاحة حاليًا. حاول بعد لحظات.' });
+      }
+    });
+  }
 
   app.get('/api/health', (_req, res) => {
     res.json({
@@ -926,14 +953,14 @@ async function startServer() {
     return res.json({ settings: nextSettings, state: sanitizeStateForClient(nextState) });
   });
 
-  // Vite or Static Frontend
-  if (process.env.NODE_ENV !== 'production') {
+  // Vite development middleware is local-only. Vercel serves the built frontend as static output.
+  if (process.env.VERCEL !== '1' && process.env.NODE_ENV !== 'production') {
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
     });
     app.use(vite.middlewares);
-  } else {
+  } else if (process.env.VERCEL !== '1') {
     const distDir = path.resolve(process.cwd(), 'dist');
     app.use(express.static(distDir));
     app.get('*', (_req, res) => {
@@ -941,12 +968,23 @@ async function startServer() {
     });
   }
 
-  app.listen(PORT, '0.0.0.0', () => {
-    console.log(`MERSAD server listening on http://localhost:${PORT}`);
+  return app;
+}
+
+const appPromise = createApp();
+
+if (process.env.VERCEL !== '1') {
+  appPromise.then((app) => {
+    app.listen(PORT, '0.0.0.0', () => {
+      console.log(`MERSAD server listening on http://localhost:${PORT}`);
+    });
+  }).catch((err) => {
+    console.error('Failed to start MERSAD server:', err);
+    process.exit(1);
   });
 }
 
-startServer().catch((err) => {
-  console.error('Failed to start MERSAD server:', err);
-  process.exit(1);
-});
+export default async function handler(req: express.Request, res: express.Response) {
+  const app = await appPromise;
+  return app(req, res);
+}
