@@ -4,7 +4,7 @@ import { Eye, EyeOff, Lock, Mail, User, ArrowLeft, Shield } from 'lucide-react';
 import type { AuthStatus, OwnerUser, SystemState } from '../types/mersad';
 import { api } from '../lib/api';
 
-const LOGIN_ARTWORK = '/src/assets/images/login_mersad_showcase_1796613737165.jpg';
+const LOGIN_ARTWORK = `${import.meta.env.BASE_URL}src/assets/images/login_mersad_showcase_1796613737165.jpg`;
 
 interface LoginScreenProps {
   authStatus: AuthStatus;
