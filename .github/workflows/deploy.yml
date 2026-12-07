@@ -1,4 +1,5 @@
 name: Deploy Mersad to GitHub Pages
+# Keep deployment on the Vite-built dist artifact only.
 
 on:
   push:
