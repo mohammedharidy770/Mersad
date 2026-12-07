@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/Mersad/',
+    base: process.env.VERCEL === '1' ? '/' : '/Mersad/',
     plugins: [
       react(),
       tailwindcss(),
