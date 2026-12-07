@@ -68,7 +68,7 @@ const NAV_ITEMS: NavItem[] = [
   { id: 'settings', label: 'الإعدادات والحساب', group: 'الإدارة والتحكم', icon: SlidersHorizontal },
 ];
 
-const OPERATOR_AVATAR = '/src/assets/images/avatar_mersad_operator_1796613048250.jpg';
+const OPERATOR_AVATAR = `${import.meta.env.BASE_URL}src/assets/images/avatar_mersad_operator_1796613048250.jpg`;
 
 export default function App() {
   const [authStatus, setAuthStatus] = useState<AuthStatus | null>(null);
