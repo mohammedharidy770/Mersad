@@ -305,8 +305,16 @@ export function readState(): SystemState {
   }
 }
 
+export function replaceCachedState(nextState: SystemState): SystemState {
+  cachedState = nextState;
+  return cachedState;
+}
+
 export function writeState(nextState: SystemState): SystemState {
   cachedState = nextState;
+  if (process.env.VERCEL === '1') {
+    return cachedState;
+  }
   if (!fs.existsSync(DATA_DIR)) {
     fs.mkdirSync(DATA_DIR, { recursive: true });
   }
